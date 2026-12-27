@@ -150,7 +150,7 @@ const Home = () => {
 
       <div style={{ textAlign: 'center', margin: '30px 0' }}>
         <img
-          src="https://d1muf25xaso8hp.cloudfront.net/https%3A%2F%2Fb8e0c18ce21bae7b3e641b6a37ff3f4a.cdn.bubble.io%2Ff1717729830743x200278486618245900%2Fmirror-distortion.png?auto=compress&fit=fill"
+          src="/images/wavy-mirror-reflection.jpg"
           alt="mirror distortion example"
           style={{ 
             width: '90%', 

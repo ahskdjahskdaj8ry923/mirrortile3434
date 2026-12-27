@@ -127,7 +127,7 @@ export default function DesigningWithMirrorTiles() {
 
         <div style={{ textAlign: 'center', margin: '20px 0' }}>
           <img
-            src="https://d1muf25xaso8hp.cloudfront.net/https%3A%2F%2Fb8e0c18ce21bae7b3e641b6a37ff3f4a.cdn.bubble.io%2Ff1717634941652x221478916136228500%2Fjcm89723i6i768_backsplash_in_home_bar_in_scandinavian_style_hom_3495bf34-4466-40a1-97e1-f32e70220537.png?auto=compress&fit=fill"
+            src="/images/square-mirror-tiles.jpg"
             alt="Square mirror tiles example"
             style={{ 
               width: '90%', 
